@@ -51,7 +51,7 @@
 ### 💰 Services
 
 <p align="center">
-  <a href="https://www.paypal.me/HemaTN">
+  <a href="https://www.paypal.me/hemabank">
     <img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Binance-FCD535?style=for-the-badge&logo=binance&logoColor=000" />
@@ -81,7 +81,7 @@
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
 
-  <a href="https://www.linkedin.com/in/hema-tata-nugraha-0a41a63b5/">
+  <a href="https://www.linkedin.com/in/hema-tata-nugraha-9b1244454/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
@@ -89,7 +89,7 @@
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
 
-  <a href="https://wa.me/6289648031844">
+  <a href="https://wa.me/6285117239129">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
 
